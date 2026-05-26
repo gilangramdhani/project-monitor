@@ -2,8 +2,13 @@
 
 # dependencies
 /node_modules
+backend/node_modules
 /.pnp
 .pnp.js
+
+# environment variables (sensitive)
+.env
+backend/.env
 
 # testing
 /coverage
